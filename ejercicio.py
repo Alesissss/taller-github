@@ -16,7 +16,7 @@ if cantidad_notas > 0:
   promedio = suma / cantidad_notas
   print(f"\nPromedio final: {promedio:.2f}")
 
-  if promedio >= 14:
+  if promedio >= 16:
     print("Estado: Aprobado con buen rendimiento.")
   elif promedio >= 10.5:
     print("Estado: Aprobado.")
